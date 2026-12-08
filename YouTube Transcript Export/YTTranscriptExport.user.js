@@ -3,7 +3,7 @@
 // @namespace    zerofdest/greasyfork-js
 // @homepageURL    https://github.com/zerofdest/greasyfork-js
 // @supportURL   https://github.com/zerofdest/greasyfork-js/issues
-// @version      1.0.1
+// @version      1.0.0
 // @description  Export YouTube transcript with chapter titles and H:MM:SS timestamps.
 // @match        https://www.youtube.com/*
 // @run-at       document-idle
