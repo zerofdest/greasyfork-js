@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         YouTube Transcript TXT Export
+// @name         YouTube Transcript Export
 // @namespace    zerofdest/greasyfork-js
 // @homepageURL    https://github.com/zerofdest/greasyfork-js
 // @supportURL   https://github.com/zerofdest/greasyfork-js/issues
