@@ -149,7 +149,7 @@
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = `${safe} [${id}].txt`;
+        a.download = `${safe}.[${id}].txt`;
         document.body.append(a);
         a.click();
         a.remove();
